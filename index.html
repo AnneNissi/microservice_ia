@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+<head>
+<meta charset="UTF-8">
+<title></title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<header>
+<h1>Microservices IA : Python 3 + FastAPI + PyMySQL</h1>
+<p></p>
+</header>
+
+
+<nav>
+<ul>
+<!-- <li><a href="#intro">Introduction</a></li> >
+<li><a href="#definition">Définition</a></li>
+<li><a href="#types">Composants</a></li>
+<li><a href="#fonctionnalites">Fonctionnalités</a></li>
+<li><a href="#technologies">Technologies</a></li>
+<li><a href="#applications">Applications</a></li>
+<li><a href="#avantages">Avantages</a></li>
+<li><a href="#limites">Limites</a></li-->
+</ul>
+</nav>
+
+
+<section id="intro">
+<h2>Introduction</h2>
+<p>Un microservice est une petite application indépendante qui fait une seule chose précise. Au lieu d'avoir un seul gros programme qui gère tout (on appelle ça un monolithe), tu découpes ton système en plusieurs petits services autonomes qui communiquent entre eux via des APIs.</p>
+
+
+<p>
+ <strong></strong>
+</p>
+
+
+</section>
+
+
+<section id="definition">
+
+
+<h2>Microservices IA</h2>
+<p>Un microservice IA c'est exactement ça, mais spécialisé dans une tâche d'intelligence artificielle : faire une prédiction, analyser un texte, détecter une anomalie, classifier une image.Il reçoit une requête, fait tourner un modèle ML, et renvoie un résultat.</p>
+<p>Le contexte qui change tout en 2026
+Les architectures microservices sont devenues le standard dans les grandes organisations. Construire des APIs scalables et à faible latence est une baseline, pas un bonus. FastAPI s'aligne parfaitement avec ce mouvement grâce à ses endpoints async et son intégration naturelle avec les plateformes de conteneurisation.
+FastAPI est devenu le choix par défaut pour le serving de modèles ML, avec des pipelines d'inférence async, des endpoints batch et streaming, et une intégration directe avec Hugging Face, PyTorch et TensorFlow</p>
+
+
+</section>
+
+
+<section id="types">
+
+
+<h2>FastAPI</h2>
+<h3></h3>
+<p>FastAPI est un framework Python pour construire des APIs REST. Tu définis des routes, il gère la validation des données, génère automatiquement une documentation interactive, et tourne de façon asynchrone ce qui lui donne une vitesse excellente.</p>
+<p>Fonctionnalités principales FastAPI:Elle offre une validation automatique des données, une génération de documentation interactive, et une exécution asynchrone pour une performance optimale.</p>
+
+<h3></h3>
+<p>
+</p>
+
+
+<h3></h3>
+<p>
+
+
+</p>
+
+
+<h3></h3>
+<p>
+
+
+</p>
+
+
+</section>
+
+
+<section id="fonctionnalites">
+
+
+<h2>PyMySQL</h2>
+<p> PyMySQL est un connecteur Python pour MySQL. Il permet à ton code d'envoyer des requêtes SQL à ta base de données et de récupérer les résultats. Simple, léger.</p>
+<p>Mais il a une limitation fondamentale dans ton contexte : il est synchrone. Dans un microservice FastAPI qui tourne sur une boucle asyncio, un appel PyMySQL bloque toute la boucle — tu annules les bénéfices de performance de FastAPI.</p>
+<p>La solution directe : aiomysql est littéralement PyMySQL réécrit en async. Les appels I/O bloquants ont été remplacés par async/await. Il expose exactement la même API — tu utilises await conn.f() là où tu appelais conn.f().</p>
+<ul>
+<!--li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li-->
+</ul>
+</section>
+<!--section id="technologies">
+<h2>Technologies utilisé</h2>
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+</section>
+<section id="applications">
+<h2>Applications de Power BI</h2>
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+</section-->
+<section id="avantages">
+<h2>Avantages</h2>
+<p>Python 3</p>
+<p></p>
+<ul>
+<li>Lisible et simple : code facile à écrire, relire et maintenir</li>
+<li>Écosystème IA imbattable : scikit-learn, PyTorch, TensorFlow, Hugging Face sont tous natifs Python</li>
+<li>Communauté massive : énorme quantité de ressources, bibliothèques et support disponibles</li>
+<li>Polyvalent : même langage pour le traitement de données, le modèle ML et le serveur API</li>
+<p>FastAPI</p>
+<li>Performances élevées : basé sur ASGI et async, il gère des milliers de requêtes simultanées sans ralentir</li>
+<li>Validation automatique : Pydantic vérifie les données entrantes sans que tu écrives une seule ligne de validation</li>
+<li>Documentation auto-générée : l'interface Swagger /docs est créée automatiquement, prête à partager</li>
+<li>Détection d'erreurs rapide : grâce au typage Python, les bugs sont détectés tôt, avant même l'exécution</li>
+<li>Courbe d'apprentissage douce : syntaxe intuitive, on est productif très rapidement</li>
+<p>PyMySQL</p>
+<li>Pur Python : aucune dépendance externe native, s'installe partout sans friction</li>
+<li>Léger : pas de surcharge, idéal pour un microservice qui veut rester simple</li>
+<li>Compatible MySQL & MariaDB : fonctionne avec les deux sans changer une ligne de code</li>
+<li>Facile à prendre en main : API simple et directe, parfait pour démarrer rapidement</li>
+</ul>
+</section>
+<section id="limites">
+<h2>Conclusions</h2>
+<p>Microservice IA · Python 3 · FastAPI · PyMySQL est une combinaison cohérente, légère et efficace pour exposer de l'intelligence artificielle via une API.
+<p>Python 3</p> est le ciment de tout c'est lui qui unifie la logique IA, la couche API et l'accès à la base de données dans un seul langage maîtrisable par une seule personne ou une petite équipe.
+<p>FastAPI</p> apporte la vitesse, la robustesse et la productivité. Tu obtiens une API documentée, validée et performante avec très peu de code. C'est aujourd'hui le standard de facto pour servir des modèles ML en production.
+<p>PyMySQL</p> joue un rôle simple mais essentiel : persister les données logs de prédictions, historiques, résultats dans une base MySQL. Il est accessible, sans friction, et suffisant pour démarrer.</p>
+<ul>
+</ul>
+</section>
+<footer>
+<p>© 2026 - Microservice IA · Python 3 · FastAPI · PyMySQL</p>
+            <p style="margin-top: 10px; opacity: 0.8;"></p>
+</footer>
+
+
+</body>
+</html>
+
